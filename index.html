@@ -1,170 +1,141 @@
 <!DOCTYPE html>
-
-<html>
+<html lang="en">
 
 <head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>Dri Torres</title>
-	<link rel="stylesheet" type="text/css" href="css/reset.css">
-	<link rel="stylesheet" type="text/css" href="css/styles.css">
-	<link rel="icon" type="image/png" href="images/zia.png" />
-	<link rel="stylesheet" href="fonts\Font-Awesome-7.x\Font-Awesome-7.x\css\fontawesome.min.css"">
-	<script type="text/javascript"src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
-	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" href="css/reset.css">
+	<link rel="stylesheet" href="css/styles.css">
+	<link rel="icon" type="image/png" href="images/zia.png">
+	
+	<!-- Font Awesome 7 (Requires both core and style-specific files) -->
+	<link rel="stylesheet" href="fonts/Font-Awesome-7.x/Font-Awesome-7.x/css/fontawesome.min.css">
+	<link rel="stylesheet" href="fonts/Font-Awesome-7.x/Font-Awesome-7.x/css/solid.min.css">
+	<link rel="stylesheet" href="fonts/Font-Awesome-7.x/Font-Awesome-7.x/css/brands.min.css">
 </head>
 
 <body>
 	<div id="container">
 		<ul class="nav" id="side">
-			<li><a href="#home"><i class="fa fa-home"></i></a></li>
-			<li><a href="#interests"><i class="fa fa-coffee"></i></a></li>
-			<li><a href="#projects"><i class="fa fa-laptop"></i></a></li>
-			<li><a href="#contact"><i class="fa fa-share-alt"></i></a></li>
+			<li><a href="#home" aria-label="Home"><i class="fa-solid fa-home"></i></a></li>
+			<li><a href="#interests" aria-label="Interests"><i class="fa-solid fa-coffee"></i></a></li>
+			<li><a href="#projects" aria-label="Projects"><i class="fa-solid fa-laptop"></i></a></li>
+			<li><a href="#contact" aria-label="Contact"><i class="fa-solid fa-share-alt"></i></a></li>
 		</ul>
+
 		<div id="page-1">
-			<br>
-			<h1>
-				Dri
-			</h1>
-			<br>
-			<p> Computer Scientist <br> Spreading the Gospal of Computer Science Wherever I can </p>
+			<h1>Dri</h1>
+			<p>Computer Scientist <br> Spreading the Gospel of Computer Science Wherever I Can</p>
 			<ul class="nav" id="enter">
 				<li>
-					<a href="#home">
-						<i class="fa fa-arrow-down"></i>
+					<a href="#home" aria-label="Enter site">
+						<i class="fa-solid fa-arrow-down"></i>
 					</a>
 				</li>
 			</ul>
 		</div>
+
 		<div id="page0">
 			<a id="home" class="smooth"></a>
 			<ul class="nav">
-				<li>
-					<a href="#interests">INTERESTS</a>
-				</li>
-				<li>
-					<a href="#projects">PROJECTS</a>
-				</li>
-				<li>
-					<a href="#contact">CONTACT</a>
-				</li>
+				<li><a href="#interests">INTERESTS</a></li>
+				<li><a href="#projects">PROJECTS</a></li>
+				<li><a href="#contact">CONTACT</a></li>
 			</ul>
-			<br clear="all" />
 		</div>
+
 		<div id="page1">
 			<a id="interests" class="smooth"></a>
 			<div class="hovertext" ontouchstart="">
-				<h1>
-					COMPUTATIONAL MATHEMATICS
-				</h1>
-				<br>
-				<span> As a little girl I dreamed of being a Mathematician.
-					Computational Math is used every day, and I enjoy studying the Mathematicians
-					who made this dream realized. One of my favorite book series on the subject are the
+				<h2>COMPUTATIONAL MATHEMATICS</h2>
+				<span>
+					As a little girl I dreamed of being a Mathematician. Computational Math is used every day, and I enjoy studying the Mathematicians who made this dream realized. One of my favorite book series on the subject is 
 					<a href="https://en.wikipedia.org/wiki/The_Art_of_Computer_Programming">
-						The Art of Computer Programming
-						Books by Donald Knuth
-					</a>
-				</span>
-			</div>
-			<div class="hovertext" ontouchstart="">
-				<h1>
-					THE WEB
-				</h1>
-				<br>
-				<span>I absolutely love keeping up with Web Conventions,
-					and Admire 
-					<a
-						href="https://en.wikipedia.org/wiki/Tim_Berners-Lee">Tim Berners-Lee</a>
-					</a>
-					greatly.
-					I support the web as an Inclusive and Democratic space.
-				</span>
-			</div>
-		</div>
-		<div id="page2">
-			<a id="projects" class="smooth"></a>
-			<div class="hovertext" ontouchstart="">
-				<h1>
-					FUNCTION FORCE
-				</h1>
-				<br>
-				<span>For my capstone in the Fall of 2015, I collaborated with the
-					game lab professors at American University to expand their game
-					called
-					<a
-						href="http://www.theeagleonline.com/article/2014/10/au-game-design-professors-participate-in-white-house-game-jam">
-						Function Force
-					</a>
-					. view the code
-					<a href="https://github.com/KevinCG/Kevin">
-						here
-					</a>
+						The Art of Computer Programming by Donald Knuth
+					</a>.
 				</span>
 			</div>
 
 			<div class="hovertext" ontouchstart="">
-				<h1>WEB ANALYTICS</h1><br>
-				<span> While on the Data Team at the
-					<a href="http://www.consumerfinance.gov/">
-						Consumer Financial Protection Bureau
-					</a>
-					I helped develop a Website that utilized 18F's
-					<a href="https://github.com/18F/analytics-reporter">
-						analytics reporter tool
-					</a>
-					to help display Google Analytics data in real time.
-					view the code
-					<a href="https://github.com/thedrean/realtime_cfpb">here
-					</a>
-				</span>
-			</div>
-			<div class="hovertext" ontouchstart="">
-				<h1>CHESS AI</h1><br>
-				<span>For an Arifical Intelligence class, I
-					integrated a chess AI on top of a chess game that we made in Java.
-					view the code
-					<a href="https://github.com/Alma-Sanchez/ChessAI2">
-						here
-					</a>
-				</span>
-			</div>
-			<div class="hovertext" ontouchstart="">
-				<h1>DC DATAFEST</h1><br>
-				<span>I participated in a 48 hour competition called DC Data Fest working with surprise data from Edmunds.com. I was
-					responsible for sampling and analysis using R and Rstudio. view our presentation <a
-						href="http://prezi.com/bwdb4yp4lcqn/?utm_campaign=share&utm_medium=copy">here</a>
-				</span>
-			</div>
-			<div class="hovertext" ontouchstart="">
-				<h1>HACKATHON PROJECTS</h1><br>
-				<span>Pennapps 2014 -> I created an Web App and Android App focusing on healthcare. I used Angular.js
-					for the front end functionality of the web app. view submission <a
-						href="http://devpost.com/software/fich">here</a><br>
-					Global Game Jam 2014 -> we developed a game for the Oculus Rift Using unity. view code <a
-						href="https://github.com/bd2595a/Global-Game-Jam-Tiger">here</a>
+				<h2>THE WEB</h2>
+				<span>
+					I absolutely love keeping up with Web Conventions and admire 
+					<a href="https://en.wikipedia.org/wiki/Tim_Berners-Lee">Tim Berners-Lee</a> 
+					greatly. I support the web as an inclusive and democratic space.
 				</span>
 			</div>
 		</div>
+
+		<div id="page2">
+			<a id="projects" class="smooth"></a>
+			<div class="hovertext" ontouchstart="">
+				<h2>FUNCTION FORCE</h2>
+				<span>
+					For my capstone in the Fall of 2015, I collaborated with the game lab professors at American University to expand their game called 
+					<a href="http://www.theeagleonline.com/article/2014/10/au-game-design-professors-participate-in-white-house-game-jam">
+						Function Force
+					</a>. View the code 
+					<a href="https://github.com/KevinCG/Kevin">here</a>.
+				</span>
+			</div>
+
+			<div class="hovertext" ontouchstart="">
+				<h2>WEB ANALYTICS</h2>
+				<span>
+					While on the Data Team at the 
+					<a href="http://www.consumerfinance.gov/">Consumer Financial Protection Bureau</a>, 
+					I helped develop a website that utilized 18F's 
+					<a href="https://github.com/18F/analytics-reporter">analytics reporter tool</a> 
+					to display Google Analytics data in real time. View the code 
+					<a href="https://github.com/thedrean/realtime_cfpb">here</a>.
+				</span>
+			</div>
+
+			<div class="hovertext" ontouchstart="">
+				<h2>CHESS AI</h2>
+				<span>
+					For an Artificial Intelligence class, I integrated a chess AI on top of a chess game that we made in Java. View the code 
+					<a href="https://github.com/Alma-Sanchez/ChessAI2">here</a>.
+				</span>
+			</div>
+
+			<div class="hovertext" ontouchstart="">
+				<h2>DC DATAFEST</h2>
+				<span>
+					I participated in a 48-hour competition called DC DataFest working with surprise data from Edmunds.com. I was responsible for sampling and analysis using R and RStudio. View our presentation 
+					<a href="http://prezi.com/bwdb4yp4lcqn/?utm_campaign=share&utm_medium=copy">here</a>.
+				</span>
+			</div>
+
+			<div class="hovertext" ontouchstart="">
+				<h2>HACKATHON PROJECTS</h2>
+				<span>
+					PennApps 2014 &rarr; I created a Web App and Android App focusing on healthcare. I used AngularJS for the front-end functionality of the web app. View submission 
+					<a href="http://devpost.com/software/fich">here</a>.<br>
+					Global Game Jam 2014 &rarr; We developed a game for the Oculus Rift using Unity. View code 
+					<a href="https://github.com/bd2595a/Global-Game-Jam-Tiger">here</a>.
+				</span>
+			</div>
+		</div>
+
 		<div id="page4">
 			<a id="contact" class="smooth"></a>
 			<div>
 				<span>
-					<a href="https://www.linkedin.com/in/dri-torres-6a8793420/"><i class="fa-brands fa-linkedin" style="color: rgb(250, 249, 248);"></i>
-</a>
-					<a href="https://github.com/dri-torres/"><i class="fa-brands fa-github"></i></a>
-					<a href="https://www.tiktok.com/@dri_computer"><i class="fa-brands fa-tiktok"></i></a>
+					<a href="https://www.linkedin.com/in/dri-torres-6a8793420/" aria-label="LinkedIn">
+						<i class="fa-brands fa-linkedin" style="color: rgb(250, 249, 248);"></i>
+					</a>
+					<a href="https://github.com/dri-torres/" aria-label="GitHub">
+						<i class="fa-brands fa-github"></i>
+					</a>
+					<a href="https://www.tiktok.com/@dri_computer" aria-label="TikTok">
+						<i class="fa-brands fa-tiktok"></i>
+					</a>
 				</span>
 			</div>
 		</div>
 	</div>
-	<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.4/jquery.min.js"></script>
-	<script src="https://rawgit.com/kswedberg/jquery-smooth-scroll/master/jquery.smooth-scroll.js"></script>
-	<script>
-		$(document).ready(function () {
-			$('ul.nav a').smoothScroll();
-			return false;
-		});
-	</script>
 </body>
 
 </html>
